@@ -1,6 +1,6 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
+* [中国历史年表][中国历史年表]
 * [User manual][usermanual]
 
 [home]: https://github.com/gkm0120/
